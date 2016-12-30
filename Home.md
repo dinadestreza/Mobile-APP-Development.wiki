@@ -1,0 +1,2 @@
+We have a strong focus and expertise in mobile app development having deployed apps for Apple iOS, Google Android and Windows Mobile. See how Keyideas team provides the technology and the development skills to transform your idea into a thoughtful and user-friendly app.
+Link :http://www.keyideasinfotech.com/request-a-quote/
